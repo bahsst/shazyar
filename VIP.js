@@ -90217,7 +90217,7 @@ function(_0x512c56, _0x2ca707) {
                 null != _0x296010['_savedResourceDeltas'] && (_0x1ebe8e['get_Resources']()['AddDelta'](0x1, -_0x296010['_savedResourceDeltas']['get_metal']()),
                 _0x1ebe8e['get_Resources']()[_0x576939(0x60a8)](0x2, -_0x296010['_savedResourceDeltas']['get_oil']()),
                 _0x296010[_0x383f0e(a0_0x534a3e._0x18cce0)] = null)),
-                _0x2a709b['IsPlayerOwned']() && _0x296010['set_Credits'](_0x4090ed['ensureInt'](_0x231e58.credits==0?94:_0x231e58.credits)),
+                _0x2a709b['IsPlayerOwned']() && _0x296010['set_Credits'](_0x4090ed['ensureInt'](_0x231e58.credits==0?10:_0x231e58.credits)),
                 null != _0x231e58['resources'] && (null != _0x231e58['resources']['r1'] && _0x1ebe8e['get_Resources']()['SetRes'](0x1, _0x231e58['resources']['r1'], !0x1),
                 null != _0x231e58['resources']['r2'] && _0x1ebe8e[_0x576939(0x6e9f)]()['SetRes'](0x2, _0x231e58['resources']['r2'], !0x1)),
                 _0x2a709b['IsBase']() && _0x1ebe8e['get_Instance']()[_0x383f0e(a0_0x534a3e._0x56204f)](),
